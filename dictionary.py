@@ -75,13 +75,11 @@ def show_items(itmes):
     for index, item in enumerate(Illit_merch):
         print(index, ":", item["name"])
 
-options = list(range(0,4))
-
 shopping_cart = []
 def choose_items():
     show_items(Illit_merch)
-    shopping_cart = options(input("What do you want to get?"))
-    for i in range(6):
+    shopping_cart = input("What do you want to get?")
+    for i in range(5):
         x = input("Would you like to get anything else? If not, type no.")
         if x == "no":
             break
@@ -93,7 +91,7 @@ def recipt(shopping_cart):
     for i in range(shopping_cart):
         print(shopping_cart[i])
         price = price + shopping_cart[i]
-        print(price)
+        print("Price" = "$"[price])
 recipt(shopping_cart)
 
 #watdatmean
